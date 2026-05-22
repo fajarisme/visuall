@@ -1,0 +1,98 @@
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.AssemblyReference.cache
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormLogin.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.Resources.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.GenerateResource.cache
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.CoreCompileInputs.cache
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\bin\Debug\Wallet.exe.config
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\bin\Debug\Wallet.exe
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\bin\Debug\Wallet.pdb
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\bin\Debug\Wallet.xml
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.exe
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.xml
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.pdb
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormRegister.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTopUp.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTransfer.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormDashboard.resources
+C:\Users\naaga\OneDrive\Documents\PA PEMVIS\Wallet\obj\Debug\Wallet.FormStruk.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Wallet.exe.config
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Wallet.exe
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Wallet.pdb
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Wallet.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.AssemblyReference.cache
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormLogin.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormDashboard.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormRegister.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormStruk.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTopup.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTransfer.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.Resources.resources
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.GenerateResource.cache
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.CoreCompileInputs.cache
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.exe
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.pdb
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\MySqlConnector.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Buffers.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Memory.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Numerics.Vectors.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\MySqlConnector.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Buffers.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Memory.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Numerics.Vectors.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\PA_FAJAR_VIS\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.Up2Date
+C:\Users\naaga\Downloads\PA_VISual-main (1)\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.AssemblyReference.cache
+C:\Users\naaga\Downloads\PA_VISual-main (1)\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.exe
+C:\Users\naaga\Downloads\PA_VISual-main (1)\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.xml
+C:\Users\naaga\Downloads\PA_VISual-main (1)\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.pdb
+C:\Users\naaga\OneDrive\Documents\PA_PEMVIS_KELOMPOK2A\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.AssemblyReference.cache
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Wallet.exe
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\MySqlConnector.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Buffers.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Memory.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Numerics.Vectors.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Wallet.exe.config
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\MySqlConnector.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Buffers.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Memory.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Numerics.Vectors.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.AssemblyReference.cache
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormLogin.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormDashboard.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormRegister.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormStruk.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTopup.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.FormTransfer.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.Resources.resources
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.GenerateResource.cache
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.CoreCompileInputs.cache
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.vbproj.Up2Date
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.exe
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.xml
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\obj\Debug\Wallet.pdb
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Wallet.pdb
+D:\New folder\PA_VISual-main\PA PEMVIS\Wallet\bin\Debug\Wallet.xml

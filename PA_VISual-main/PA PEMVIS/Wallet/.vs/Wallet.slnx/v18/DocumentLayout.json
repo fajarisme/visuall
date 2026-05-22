@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|d:\\new folder\\pa_visual-main\\pa pemvis\\wallet\\formdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formtopup.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formtopup.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formtransfer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formtransfer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formtopup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formtopup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formtransfer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formtransfer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formregister.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formregister.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formtopup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formtopup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\modulekoneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:modulekoneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formstruk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formstruk.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\formregister.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E5D744D1-33D2-4684-BC66-18E31F1E8383}|Wallet.vbproj|solutionrelative:formregister.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDashboard.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormDashboard.vb",
+              "RelativeDocumentMoniker": "FormDashboard.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormDashboard.vb [Design]",
+              "RelativeToolTip": "FormDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T01:59:03.694Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormTransfer.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTransfer.vb",
+              "RelativeDocumentMoniker": "FormTransfer.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTransfer.vb [Design]",
+              "RelativeToolTip": "FormTransfer.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T02:21:14.202Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormDashboard.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormDashboard.vb",
+              "RelativeDocumentMoniker": "FormDashboard.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormDashboard.vb",
+              "RelativeToolTip": "FormDashboard.vb",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAowAgBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T02:20:54.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormTopup.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.vb",
+              "RelativeDocumentMoniker": "FormTopup.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.vb",
+              "RelativeToolTip": "FormTopup.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T01:59:17.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormTransfer.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTransfer.vb",
+              "RelativeDocumentMoniker": "FormTransfer.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTransfer.vb",
+              "RelativeToolTip": "FormTransfer.vb",
+              "ViewState": "AgIAADcBAAAAAAAAAAAQwEMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T02:22:20.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormTopup.Designer.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.Designer.vb",
+              "RelativeDocumentMoniker": "FormTopup.Designer.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.Designer.vb",
+              "RelativeToolTip": "FormTopup.Designer.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T02:00:11.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormRegister.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormRegister.vb",
+              "RelativeDocumentMoniker": "FormRegister.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormRegister.vb",
+              "RelativeToolTip": "FormRegister.vb",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAowOsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T19:05:16.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormRegister.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormRegister.vb",
+              "RelativeDocumentMoniker": "FormRegister.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormRegister.vb [Design]",
+              "RelativeToolTip": "FormRegister.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T19:05:14.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAkwIkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T19:03:59.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModuleKoneksi.vb",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\ModuleKoneksi.vb",
+              "RelativeDocumentMoniker": "ModuleKoneksi.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\ModuleKoneksi.vb",
+              "RelativeToolTip": "ModuleKoneksi.vb",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwC8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T17:40:05.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormTopup.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.vb",
+              "RelativeDocumentMoniker": "FormTopup.vb",
+              "ToolTip": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormTopup.vb [Design]",
+              "RelativeToolTip": "FormTopup.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T17:40:00.394Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormStruk.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormStruk.vb",
+              "RelativeDocumentMoniker": "FormStruk.vb",
+              "ToolTip": "C:\\Users\\naaga\\OneDrive\\Documents\\PA_PEMVIS_KELOMPOK2A\\PA_VISual-main\\PA PEMVIS\\Wallet\\FormStruk.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-22T01:36:46.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "D:\\New folder\\PA_VISual-main\\PA PEMVIS\\Wallet\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\naaga\\OneDrive\\Documents\\PA_PEMVIS_KELOMPOK2A\\PA_VISual-main\\PA PEMVIS\\Wallet\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-21T17:36:46.499Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
